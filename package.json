@@ -1,0 +1,13 @@
+
+{
+  "name": "kawsar-telegram-assistant",
+  "version": "1.0.0",
+  "description": "Kawsar Telegram AI Bot",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
